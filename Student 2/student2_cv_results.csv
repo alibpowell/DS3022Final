@@ -1,0 +1,8 @@
+Model,Features,R2,RMSE,MAE
+Random Forest,Price history only,-0.326,0.785,0.6937
+Random Forest,Drought + month only,-13.7383,1.4477,1.2776
+Random Forest,Price history + drought,-5.7497,1.1204,0.9599
+Gradient Boosting,Price history only,-0.2185,0.718,0.6269
+Gradient Boosting,Drought + month only,-13.5048,1.4494,1.2885
+Gradient Boosting,Price history + drought,-3.9911,0.9973,0.8604
+Persistence baseline,Last month price,0.8589,0.2009,0.1497
