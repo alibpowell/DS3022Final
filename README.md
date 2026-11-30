@@ -35,3 +35,5 @@ counts, and SHA-256 hashes. [`scripts/create_data_split.py`](scripts/create_data
 created the split using Python's standard library and refuses to overwrite it.
 Reporting CSVs are read-only as a local safeguard; Git does not preserve that
 read-only setting, so the holdout rule still applies in other checkouts.
+
+Student 2: Olivia Teng 
