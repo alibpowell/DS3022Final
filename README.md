@@ -39,9 +39,6 @@ read-only setting, so the holdout rule still applies in other checkouts.
 
 ## Individual Model Assignments
 
-
-## Individual Model Assignments
-
 - **Student 1: Ali Powell** — A penalized linear model (Ridge Regression) AND a Support Vector Machine (SVR)
 - **Student 2: Olivia Teng** — TWO ensemble methods: one Bagging-type model (Random Forest) AND one Boosting-type model (Gradient Boosting)
 - **Student 3: William Sutton** — ONE neural network implemented and trained in PyTorch
