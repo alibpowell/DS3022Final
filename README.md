@@ -36,6 +36,13 @@ created the split using Python's standard library and refuses to overwrite it.
 Reporting CSVs are read-only as a local safeguard; Git does not preserve that
 read-only setting, so the holdout rule still applies in other checkouts.
 
-Student 1: Ali Powell - Ridge Regression and SVR
-Student 2: Olivia Teng 
-Student 3: Will Sutton
+
+## Individual Model Assignments
+
+
+## Individual Model Assignments
+
+- **Student 1: Ali Powell** — A penalized linear model (Ridge Regression) AND a Support Vector Machine (SVR)
+- **Student 2: Olivia Teng** — TWO ensemble methods: one Bagging-type model (Random Forest) AND one Boosting-type model (Gradient Boosting)
+- **Student 3: William Sutton** — ONE neural network implemented and trained in PyTorch
+
